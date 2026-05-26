@@ -1,0 +1,11 @@
+venv/
+env/
+__pycache__/
+
+.DS_Store
+
+data/raw/*.csv
+data/processed/*.db
+
+data/outputs/*
+!data/outputs/master_dashboard_data.csv

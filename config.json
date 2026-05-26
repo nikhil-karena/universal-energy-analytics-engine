@@ -1,0 +1,13 @@
+{
+    "target_region": "DE",
+    "file_paths": {
+        "generation_directory": "data/raw/",
+        "price_data": "data/raw/raw_prices.csv"
+    },
+    "database": {
+        "sqlite_path": "sqlite:///data/processed/universal_energy.db"
+    },
+    "project_mode": "Asset_Valuation",
+    "global_multiplier": 0.94,
+    "anomaly_definition": "computed_financial_impact > 1000000"
+}
