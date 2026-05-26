@@ -6,7 +6,7 @@
 ![SQLite](https://img.shields.io/badge/SQLite-Data_Warehouse-lightgrey.svg)
 ![Tableau](https://img.shields.io/badge/Tableau-BI_Dashboard-orange.svg)
 
-[🔗 **View the Live Interactive Dashboard on Tableau Public**](YOUR_TABLEAU_PUBLIC_LINK_HERE)
+[🔗 **View the Live Interactive Dashboard on Tableau Public**](https://public.tableau.com/app/profile/nikhil.karena/viz/GermanGridAnalyticsDynamicYieldExposureDashboard/Dashboard1)
 
 ![Dashboard Preview](assets/dashboard_preview.png)
 
